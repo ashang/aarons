@@ -1901,3 +1901,6 @@ esac
 
 # complete -p | less
 complete -W menuconfig make
+### bling.sh source start
+test -f /usr/share/bazzite-cli/bling.sh && source /usr/share/bazzite-cli/bling.sh
+### bling.sh source end
