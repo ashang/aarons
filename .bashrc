@@ -738,13 +738,15 @@ export LC_CTYPE=en_GB.UTF-8
 # See http://fcitx-im.org/wiki/Input_method_related_environment_variables#XMODIFIERS
 # for sway and alike
 
-export XMODIFIERS="@im=fcitx"
-export SDL_IM_MODULE=fcitx
+#IME=fcitx
+IME=ibus
+export XMODIFIERS="@im=$IME"
+export SDL_IM_MODULE=$IME
 
 ##export GTK_IM_MODULE=xim
-export GTK_IM_MODULE=fcitx
+export GTK_IM_MODULE=$IME
 ###export QT_IM_MODULE=xim
-export QT_IM_MODULE=fcitx
+export QT_IM_MODULE=$IME
 #
 # export RESIN_HOME
 export SHLVL=1
@@ -901,6 +903,13 @@ function prompt_git() {
 }
 
 # brew
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
+
+# Install Homebrew's dependencies if you have sudo access:
+#   sudo dnf group install development-tools
+# For more information, see:
+#   https://docs.brew.sh/Homebrew-on-Linux
+
 prependpath ${HOMEBREW_PREFIX}/bin
 
 if hash brew &>/dev/null; then
