@@ -903,7 +903,11 @@ function prompt_git() {
 }
 
 # brew
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
+if test -x /home/linuxbrew/.linuxbrew/bin/brew; then 
+  eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
+elif test -x /opt/homebrew/bin/brew; then 
+  eval "$(/opt/homebrew/bin/brew shellenv bash)"
+fi
 
 # Install Homebrew's dependencies if you have sudo access:
 #   sudo dnf group install development-tools
