@@ -721,32 +721,32 @@ alias hw='hwinfo --short'
 
 alias big="expac -H M '%m\t%n' | sort -h | nl" # Sort packages in MB
 
-# Replace ls with exa
-if hash exa &>/dev/null; then
-  alias tree='exa --tree --icons --color=always'
-  alias exa='exa -B' &&
-    alias ls='exa --group-directories-first --icons' &&
-    alias la='exa -a --color=auto --group-directories-first --icons' &&
-    alias ll='exa -l --color=auto --group-directories-first --icons' &&
-    alias l='exa -l --color=auto --group-directories-first --icons' &&
-    alias l.="exa -a | \grep -E '^\.'" # show only dotfiles
-  alias lT='exa -aT --color=auto --group-directories-first --icons --level=3' &&
-    # exa --oneline --reverse --sort=size
-    # exa --long --header --inode --git
-    # exa --long --tree --level=3
+# Replace ls with eza, previously exa - https://eza.rocks/
+if hash eza &>/dev/null; then
+  alias tree='eza --tree --icons --color=always'
+  alias eza='eza -B --tree --level=2 --git --icons --group-directories-first' &&
+    alias ls='eza --group-directories-first ' &&
+    alias la='eza -a --color=auto --group-directories-first ' &&
+    alias ll='eza -l --color=auto --group-directories-first ' &&
+    alias l='eza -l --color=auto --group-directories-first ' &&
+    alias l.="eza -a | \grep -E '^\.'" # show only dotfiles
+  alias lT='eza -aT --color=auto --group-directories-first --level=3' &&
+    # eza --oneline --reverse --sort=size
+    # eza --long --header --inode --git
+    # eza --long --tree --level=3
     # Size sort order opposite to \ls -lS
-    alias lS='exa -al --color=auto --group-directories-first --sort=size --reverse' &&
-    alias lSr='exa -al --color=auto --group-directories-first --sort=size' &&
+    alias lS='eza -al --color=auto --sort=size --reverse' &&
+    alias lSr='eza -al --color=auto --sort=size' &&
     # Time sort order same to \ls -t
-    alias lt='exa -al --color=auto --group-directories-first --sort=time' &&
-    alias ltr='exa -al --color=auto --group-directories-first --sort=time --reverse' &&
+    alias lt='eza -al --color=auto --sort=time' &&
+    alias ltr='eza -al --color=auto --sort=time --reverse' &&
 
     # -sold same to \ls -t
-    alias lt='exa -l -sold'
-  alias ltr='exa -l -snew'
-  alias lta='exa -la -sold'
-  alias ltra='exa -la -snew'
-  alias ldir='exa -lD'
+    alias lt='eza -l -sold'
+  alias ll='eza -lah --header --group-directories-first'
+  alias lta='eza -la -sold'
+  alias ltra='eza -la -snew'
+  alias ldir='eza -lD'
 else
   alias lf='ls . -rt1 | tail -1'
   alias ldir="\ls -Al | grep ^d"
@@ -1227,7 +1227,6 @@ alias cargo='cargo -vv --color=auto'
 alias cg='grep -in --color -I'
 alias cgr='grep -in --color -rI'
 alias gg='git grep -a -i'
-alias lt='ls -ltr'
 alias h='history  | tail -39 | more'
 alias hs='history | tail -40 | more'
 

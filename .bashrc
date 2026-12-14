@@ -628,10 +628,6 @@ if type -P dircolors >/dev/null; then
     PS1='\[\033[01;32m\][\u@\h\[\033[01;37m\] \W\[\033[01;32m\]]\$\[\033[00m\] '
   fi
 
-  alias ls='ls --color=auto'
-  #alias dir='dir --color=auto'
-  #alias vdir='vdir --color=auto'
-
   alias grep='grep --color=auto'
   alias fgrep='fgrep --color=auto'
   alias egrep='egrep --color=auto'
@@ -903,9 +899,9 @@ function prompt_git() {
 }
 
 # brew
-if test -x /home/linuxbrew/.linuxbrew/bin/brew; then 
+if test -x /home/linuxbrew/.linuxbrew/bin/brew; then
   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
-elif test -x /opt/homebrew/bin/brew; then 
+elif test -x /opt/homebrew/bin/brew; then
   eval "$(/opt/homebrew/bin/brew shellenv bash)"
 fi
 
@@ -1872,9 +1868,6 @@ type -P mise >/dev/null && eval "$(mise activate bash)"
 #echo $PATH
 # set +x
 
-# Alias definitions.
-test -r $HOME/.aliases && source $HOME/.aliases
-
 case "$(uname -s)" in
 Linux)
   if [[ "${XDG_SESSION_TYPE:-}" == "wayland" || -n "${WAYLAND_DISPLAY:-}" ]]; then
@@ -1917,3 +1910,6 @@ complete -W menuconfig make
 ### bling.sh source start
 test -f /usr/share/bazzite-cli/bling.sh && source /usr/share/bazzite-cli/bling.sh
 ### bling.sh source end
+
+# Alias definitions.
+test -r $HOME/.aliases && source $HOME/.aliases
