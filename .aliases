@@ -732,13 +732,9 @@ if hash eza &>/dev/null; then
     alias lS='eza -al --sort=size --reverse' &&
     alias lSr='eza -al --sort=size' &&
     # Time sort order same to \ls -t
-    alias lt='eza -al --sort=time' &&
-    alias ltr='eza -al --sort=time --reverse' &&
-
-    # -sold same to \ls -t
-    alias lt='eza -l -sold'
-  alias ll='eza -lah --header --group-directories-first'
-  alias lta='eza -la -sold'
+    alias lt='eza -al --sort=time --reverse' &&
+    alias ltr='eza -al --sort=time' &&
+    alias ll='eza -lah --header --group-directories-first'
   alias ltra='eza -la -snew'
   alias ldir='eza -lD'
 else
@@ -746,14 +742,10 @@ else
   alias lf='ls . -rt1 | tail -1'
   alias ldir="\ls -Al | grep ^d"
   alias lh='ls -A | grep -E "^\."'
-  alias lt='ls -lt'
-  alias lta='ls -ltA'
   alias l='ls -CF'
   alias l='ls -lav --ignore=.?*' # show long listing but no hidden dotfiles except "."
   alias l='ls -lAv'              # show long listing but no hidden dotfiles except "."
   alias l.='ls -alv --ignore=..' # show long listing of all except ".."
-  alias l='ls -ah --color'
-  alias l='ls -CF'
   #-A, --almost-all			do not list implied . and ..
   alias l.='ls -lAv' # show long listing of all except ".."
   alias la='ls -A'
@@ -763,11 +755,9 @@ else
   alias lS='ls -lS'
   alias lSr='ls -lSr'
   alias lt='ls -lt'
-  alias lt='ls -ltA'
-  alias lta='ls -lta'
+  alias lta='ls -ltA'
   alias ltr='ls -ltr'
-  alias ltr='ls -ltAr'
-  alias ltra='ls -ltra'
+  alias ltra='ls -ltrA'
 fi
 
 # Usage: kotin_run foo.kt <args-list> to compile foo.kt into foo.kt.jar and run it with the optional <args-list>
