@@ -17,10 +17,9 @@ alias a='alias'
 
 #grep: warning: GREP_COLOR='1;37;45' is deprecated; use GREP_COLORS='mt=1;37;45'
 # Never use 'grep --color=always', control characters apply!
-# alias grep='GREP_COLORS="mt=1;37;45" LANG=C \grep -E -s -I --color=auto --exclude-dir=_site --exclude-dir=.git'
-alias g='GREP_COLORS="mt=1;37;45" LANG=C \grep -E -s -I --color=auto --exclude-dir={.cache,.git,.idea,.tox,_site}'
+# alias grep='GREP_COLORS="mt=1;37;45" LANG=C \grep -E -s -I --color=auto --exclude-dir={.cache,.git,.idea,.tox,_site}'
 #alias grep='grep --colour=auto'
-alias grep='grep --exclude-dir=.git -s -In --colour'
+#alias grep='grep --exclude-dir=.git -s -In --colour'
 #alias fgrep='fgrep --color=auto --exclude-dir={.bzr,CVS,.git,.hg,.svn,.idea,.tox}'
 alias fgrep='grep -F'
 #alias egrep='\grep -P --color=auto'

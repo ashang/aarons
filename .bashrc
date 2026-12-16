@@ -691,9 +691,11 @@ export TZ
 
 # LC_ALL would overide all others
 unset LC_ALL
-# system messages shouldn't be translated
+#export LC_ALL=en_US.UTF-8
 
+# system messages shouldn't be translated
 export LC_MESSAGES=C
+
 # prefer YYYY-MM-DD HH:mm (ISO 8601)
 # TODO: find a better solution
 
@@ -702,17 +704,13 @@ export LC_MESSAGES=C
 # it's a safe failback nowadays
 LANG=$(locale -a | grep -e '^C.[uU][tT][fF]-\?8$')
 
-export LANG=${LANG:-C}
-
 #export LANG=en_US.UTF-8
+export LANG=${LANG:-C}
 #export LANGUAGE=en_US.UTF-8
-export LC_ALL=en_GB.UTF-8
-export LC_CTYPE=en_GB.UTF-8
+#export LC_CTYPE=en_US.UTF-8
 
 #export LANG=$(locale -uU)
 #export LANG="en_HK:en"
-#export LC_CTYPE=pt_BR.UTF-8
-#export LC_TIME=en_DK.UTF-8
 
 #export PKG_CONFIG_PATH=/usr/lib/pkgconfig
 #export LD_LIBRARY_PATH=/lib:/usr/lib:/opt/lib
