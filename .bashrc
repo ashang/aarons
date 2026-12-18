@@ -1808,7 +1808,7 @@ if [ -z "${debian_chroot:-}" ] && [ -r /etc/debian_chroot ]; then
   debian_chroot=$(</etc/debian_chroot)
 fi
 
-PS1="#${debian_chroot:+($debian_chroot)} \D{W%V.%u} \t \[\033[41;33m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]/ $ "
+PS1="#${debian_chroot:+($debian_chroot)} \D{W%V.%u} \t \[\033[41;33m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]/ \n$ "
 
 export LABS="${HOME}/.local"
 export BBDIR="${LABS}/bitbake"
@@ -1911,3 +1911,7 @@ test -f /usr/share/bazzite-cli/bling.sh && source /usr/share/bazzite-cli/bling.s
 
 # Alias definitions.
 test -r $HOME/.aliases && source $HOME/.aliases
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/var/home/aaron/.lmstudio/bin"
+# End of LM Studio CLI section
