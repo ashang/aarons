@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=corplink
+Comment=corplinkstartup script
+Exec=/opt/Corplink/corplink --hidden
+StartupNotify=false
+Terminal=false

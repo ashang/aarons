@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=corplink-uc-ui
+Comment=corplink-uc-ui startup script
+Exec=${INSTALL_DIR_PREFIX}/bin/corplink-uc --cmd=normal --switch-process-privilege=user --switch-smaster-process
+StartupNotify=false
+Terminal=false

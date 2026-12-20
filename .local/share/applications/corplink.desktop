@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name[zh_CN]=星连
+Name=Novalink
+#Exec=env NODE_ENV=production /opt/Corplink/corplink --no-sandbox %U
+Exec=/opt/Corplink/corplink --no-sandbox %U
+Terminal=false
+Type=Application
+Icon=corplink
+StartupWMClass=FeiLian
+MimeType=x-scheme-handler/corplink;x-scheme-handler/feilian;x-scheme-handler/seal;
+Categories=Utility;
