@@ -1,8 +1,0 @@
-[Desktop Entry]
-Name=Feishu
-GenericName=Feishu
-Exec=/usr/bin/bytedance-feishu-stable %U
-Terminal=false
-Type=Application
-X-GNOME-Autostart-enabled=true
-X-GNOME-Autostart-Delay=10
