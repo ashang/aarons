@@ -1,0 +1,15 @@
+[Unit]
+Description=Baton local worker and device daemon
+ConditionFileIsExecutable=/home/aaron/.local/bin/baton
+
+[Service]
+StartLimitInterval=5
+StartLimitBurst=10
+ExecStart=/home/aaron/.local/bin/baton "daemon" "start" "--foreground" "--socket" "/run/user/1000/baton/baton.sock" "--state-dir" "/home/aaron/.local/state/baton" "--config-dir" "/home/aaron/.config/baton"
+Restart=on-failure
+RestartSec=120
+EnvironmentFile=-/etc/sysconfig/baton-daemon
+
+Environment=BATON_SERVICE_NAME=baton-daemon
+[Install]
+WantedBy=multi-user.target
