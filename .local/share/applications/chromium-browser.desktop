@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=chromium-browser
+Type=Application
+Terminal=false
+Exec=/opt/chromium.org/chromium --user-data-dir=/home/aaron/chromium-cosmic --profile-directory=Default --app-id=ihcjiomfpnnlmbpfmddolimmaipccpfb
+Icon=chromium.svg
+NoDisplay=true
+StartupWMClass=crx_ihcjiomfpnnlmbpfmddolimmaipccpfb

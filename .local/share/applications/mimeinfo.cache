@@ -1,3 +1,11 @@
 [MIME Cache]
+message/rfc822=bytedance-feishu.desktop;
+x-scheme-handler/corplink=corplink.desktop;
+x-scheme-handler/feilian=corplink.desktop;
+x-scheme-handler/feishu=bytedance-feishu.desktop;
+x-scheme-handler/feishu-open=bytedance-feishu.desktop;
 x-scheme-handler/kiro=kiro-url-handler.desktop;
 x-scheme-handler/kirocrew=kirocrew-desktop-appimage.desktop;
+x-scheme-handler/lark=bytedance-feishu.desktop;
+x-scheme-handler/seal=corplink.desktop;
+x-scheme-handler/x-feishu=bytedance-feishu.desktop;

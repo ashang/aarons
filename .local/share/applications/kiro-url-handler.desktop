@@ -9,4 +9,3 @@ StartupNotify=true
 Categories=Utility;TextEditor;Development;IDE;
 MimeType=x-scheme-handler/kiro;
 Keywords=kiro;
-

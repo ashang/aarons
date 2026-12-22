@@ -2,7 +2,7 @@
 Name=Ubuntu-latest
 GenericName=Terminal entering Ubuntu-latest
 Comment=Terminal entering Ubuntu-latest
-Categories=Distrobox;System;Utility
+Categories=X-Distrobox;System;Utility
 Exec=/usr/bin/distrobox enter  ubuntu-latest
 Icon=/home/aaron/.local/share/icons/distrobox/fedora.png
 Keywords=distrobox;
