@@ -3,6 +3,6 @@ Version=1.0
 Name=chromium-asahi
 Type=Application
 Terminal=false
-Exec=/opt/chromium.org/chrome --user-data-dir=/home/aaron/chromium-asa --profile-directory=Default
+Exec=/opt/chromium.org/chrome --user-data-dir=/home/aaron/chromium-asa # --profile-directory=Default
 Icon=Chromium.png
 NoDisplay=true

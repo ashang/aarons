@@ -3,7 +3,7 @@ Version=1.0
 Name=chromium-browser
 Type=Application
 Terminal=false
-Exec=/opt/chromium.org/chrome --user-data-dir=/home/aaron/chromium-cosmic --profile-directory=Default --app-id=ihcjiomfpnnlmbpfmddolimmaipccpfb
+Exec=/opt/chromium.org/chrome --user-data-dir=/home/aaron/chromium-cosmic # --profile-directory=Default --app-id=ihcjiomfpnnlmbpfmddolimmaipccpfb
 Icon=Chromium.png
 NoDisplay=true
 StartupWMClass=crx_ihcjiomfpnnlmbpfmddolimmaipccpfb
